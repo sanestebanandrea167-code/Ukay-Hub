@@ -1,0 +1,49 @@
+﻿Public Class Form5
+    Private Sub LinkLabel1_LinkClicked(sender As Object, e As LinkLabelLinkClickedEventArgs) Handles LinkLabel1.LinkClicked
+        Dim frm1 As New Form1()
+        frm1.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub Label1_Click(sender As Object, e As EventArgs) Handles Label1.Click
+        Dim frm2 As New Form2()
+        frm2.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub Label3_Click(sender As Object, e As EventArgs) Handles Label3.Click
+        Dim frm3 As New Form3()
+        frm3.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub Label5_Click(sender As Object, e As EventArgs) Handles Label5.Click
+        Dim frm4 As New Form4()
+        frm4.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub Label9_Click(sender As Object, e As EventArgs) Handles Label9.Click
+        Dim frm6 As New Form6()
+        frm6.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub Label11_Click(sender As Object, e As EventArgs) Handles Label11.Click
+        Dim frm7 As New Form7()
+        frm7.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub Label13_Click(sender As Object, e As EventArgs) Handles Label13.Click
+        Dim frm8 As New Form8()
+        frm8.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub Label15_Click(sender As Object, e As EventArgs) Handles Label15.Click
+        Dim frm9 As New Form9()
+        frm9.Show()
+        Me.Hide()
+    End Sub
+End Class
